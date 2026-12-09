@@ -53,3 +53,21 @@ body.redesign{margin:0;background:var(--paper);color:var(--ink);font-size:16px;l
 @media(max-width:1050px) and (min-width:751px){.redesign .front-copy{padding:22px 30px;width:53%}.redesign .front-copy h1{font-size:40px;margin-bottom:12px}.redesign .front-copy .eyebrow{font-size:11px;letter-spacing:.08em}.redesign .front-copy p{font-size:16px}.map-card>.portal-art{width:115px;height:115px}.map-card h3{font-size:23px;max-width:85%}.map-label{font-size:12px}.map-card .map-content{display:block}.redesign .map-catalog .map-content{display:block}.redesign .map-catalog .map-icon{margin-bottom:12px}.redesign .block-banner.visual-banner{grid-template-columns:minmax(0,1fr) 180px;gap:18px}.visual-banner-art{width:180px;height:180px}}
 @media(max-width:750px){.redesign .front-hero{display:flex;flex-direction:column;aspect-ratio:auto;background:#faf7f1}.redesign .front-copy{width:100%;height:auto;padding:28px 25px 20px}.redesign .front-copy h1{font-size:44px}.redesign .front-copy p{font-size:17px}.redesign .front-copy .eyebrow{font-size:12px}.redesign .front-hero>.front-sky{position:static;z-index:0;display:block;width:100%;height:auto;max-height:none;aspect-ratio:3/1;object-fit:fill}.map-card{min-height:340px}.map-card>.portal-art{width:140px;height:140px}.map-card h3{max-width:78%;font-size:26px}.redesign .map-catalog .map-content{display:flex}.redesign .map-catalog .map-icon{margin:0}.resource-band-grid>a{gap:18px}.resource-band-grid strong{font-size:19px}.redesign .block-banner.visual-banner{display:flex;flex-direction:column;align-items:stretch;padding:26px 23px;gap:18px}.visual-banner-art{width:170px;height:170px;align-self:flex-end;margin-top:-8px}.visual-banner-copy h1{font-size:34px}.visual-banner-copy .lead{font-size:17px}.visual-banner-copy .eyebrow{font-size:12px}.visual-banner-copy .block-symbol{width:32px;height:32px;margin-right:8px}}
 @media print{.portal-art,.visual-banner-art,.front-sky{display:none!important}.redesign .front-hero{aspect-ratio:auto}.redesign .front-copy{width:100%;padding:0}.map-card h3{max-width:100%}.redesign .block-banner.visual-banner{display:block}}
+
+/* Contrast de totes les fitxes: text blanc als controls i quadres turquesa. */
+.redesign .home-button,
+.redesign .home-button:visited,
+.redesign .home-button:hover,
+.redesign .home-button:focus-visible,
+.redesign .detail-links a,
+.redesign .detail-links a:visited,
+.redesign .detail-links a:hover,
+.redesign .detail-links a:focus-visible{color:#fff;background:#00718d}
+.redesign .home-button *,
+.redesign .detail-links a *{color:inherit}
+.redesign #detailContent .observation{background:#00718d;border-radius:12px;padding:18px 20px;color:#fff}
+.redesign #detailContent .observation h3,
+.redesign #detailContent .observation p,
+.redesign #detailContent .observation a{color:#fff}
+.redesign .home-button:hover,
+.redesign .detail-links a:hover{background:#00566c}
